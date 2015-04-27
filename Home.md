@@ -1,6 +1,6 @@
 # **Introduction**
 
-Project developers:
+**Project developers:**
 
 Markéta Hanušová, Jana Čokinová, Viktor Bako, Matej Vaško
 
