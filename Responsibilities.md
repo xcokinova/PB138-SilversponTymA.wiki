@@ -1,6 +1,6 @@
 # Division of labor
 
-* Markéta Hanušová:
+* Markéta Hanušová: N/A
 * Jana Čokinová:
 * Viktor Bako:
-* Matej Vaško:
+* Matej Vaško: vizualizácia dosiek pomocou SVG
